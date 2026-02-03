@@ -6,12 +6,39 @@ import { cn } from '@/lib/utils';
 const inter = Inter({ subsets: ['latin'], variable: '--font-sans' });
 
 export const metadata: Metadata = {
-  title: 'Roofing Material & Waste Estimator | Professional Tool',
-  description: 'Instantly calculate roof area, shingle bundles, and waste factors. Free professional roofing estimator for contractors and homeowners.',
+  metadataBase: new URL('https://tanveerpy.github.io/roofing'),
+  title: {
+    default: 'ProRoof Calculator | Free Roofing Material & Waste Estimator',
+    template: '%s | ProRoof Calculator',
+  },
+  description: 'Instantly calculate roof area, shingle bundles, and waste factors. Free professional roofing estimator for contractors and homeowners. Accurate, private, and easy to use.',
+  keywords: ['roofing calculator', 'shingle estimator', 'roof pitch calculator', 'roofing waste factor', 'roofing material cost', 'DIY roofing'],
+  authors: [{ name: 'ProRoof Team' }],
+  creator: 'ProRoof Team',
+  icons: {
+    icon: '/favicon.ico',
+  },
   openGraph: {
-    title: 'Roofing Material & Waste Estimator',
+    title: 'ProRoof Calculator | Free Roofing Material & Waste Estimator',
     description: 'Accurate roof area and material calculation with waste factor adjustment.',
+    url: 'https://tanveerpy.github.io/roofing',
+    siteName: 'ProRoof Calculator',
+    locale: 'en_US',
     type: 'website',
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      'max-video-preview': -1,
+      'max-image-preview': 'large',
+      'max-snippet': -1,
+    },
+  },
+  verification: {
+    google: 'your-google-site-verification', // User needs to add this
   },
 };
 

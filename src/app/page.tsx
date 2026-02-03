@@ -205,11 +205,6 @@ export default function Home() {
 
         </div>
 
-        {/* Documentation Section */}
-        <UserGuide />
-        <MethodologySection />
-        <FAQSection />
-
       </div>
     </main >
   );

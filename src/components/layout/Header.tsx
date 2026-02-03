@@ -20,13 +20,13 @@ export function Header() {
 
                 {/* Desktop Nav */}
                 <nav className="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600 dark:text-slate-400">
-                    <Link href="/#calculator" className="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">
+                    <Link href="/" className="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">
                         Calculator
                     </Link>
-                    <Link href="/#guide" className="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">
+                    <Link href="/guide" className="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">
                         How-to Guide
                     </Link>
-                    <Link href="/#faq" className="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">
+                    <Link href="/faq" className="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">
                         FAQ
                     </Link>
                     <Link href="/blog" className="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">
